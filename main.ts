@@ -6,7 +6,7 @@ import { join } from "node:path";
 
 const ENTRY: string = [
   "Mahogany Teakwood candle, inspired by Bath and Body Works Mahogany Teakwood — original blend from public notes, not the proprietary formula.",
-  "One 240ml jar candle, 198g pour: soy wax 180g; fragrance oils 18g (10% load by wax weight); cotton wick 2g, sized for a 70mm-wide jar.",
+  "One 260ml jar candle, 198g pour: soy wax 180g; fragrance oils 18g (10% load by wax weight); cotton wick 2g, sized for a 70mm-wide jar.",
   "Fragrance oils: rich mahogany 7g, black teakwood 6g, dark oak 3.5g, frosted lavender 1.5g. 7+6+3.5+1.5=18g; 180+18=198g.",
   "1) Stick the wick centred in a clean dry jar; peg it upright across the rim.",
   "2) Melt wax in a jug in a pan of simmering water to 75°C/167°F, stirring; no direct flame.",
